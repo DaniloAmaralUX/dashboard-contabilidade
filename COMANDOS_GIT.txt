@@ -1,0 +1,15 @@
+COMANDOS PARA EXECUTAR NO GIT BASH OU TERMINAL:
+
+cd C:\Users\dar\dashboard-contabilidade
+
+git init
+git add .
+git commit -m "Initial commit: Dashboard Contabilidade completo com todas as funcionalidades"
+git remote add origin https://github.com/DaniloAmaralUX/dashboard-contabilidade.git
+git branch -M main
+git push -u origin main
+
+OU EXECUTE O SCRIPT PowerShell:
+
+.\git-push.ps1
+
